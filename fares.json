@@ -1,0 +1,465 @@
+{
+ "v": 1,
+ "generated": "2026-12-16T10:03:15.101Z",
+ "rows": {
+  "AT": {
+   "power": {
+    "v": 0.326,
+    "unit": "EUR",
+    "label": {
+     "en": "2,500–4,999 kWh a year",
+     "ar": "٢٬٥٠٠–٤٬٩٩٩ كيلووات سنوياً"
+    },
+    "eff": "2026-S1",
+    "chk": "2026-12-16",
+    "every": 180,
+    "src": [
+     "Eurostat",
+     "https://ec.europa.eu/eurostat/databrowser/view/nrg_pc_204/default/table?lang=en"
+    ]
+   }
+  },
+  "BE": {
+   "power": {
+    "v": 0.3575,
+    "unit": "EUR",
+    "label": {
+     "en": "2,500–4,999 kWh a year",
+     "ar": "٢٬٥٠٠–٤٬٩٩٩ كيلووات سنوياً"
+    },
+    "eff": "2026-S1",
+    "chk": "2026-12-16",
+    "every": 180,
+    "src": [
+     "Eurostat",
+     "https://ec.europa.eu/eurostat/databrowser/view/nrg_pc_204/default/table?lang=en"
+    ]
+   }
+  },
+  "BG": {
+   "power": {
+    "v": 0.1341,
+    "unit": "EUR",
+    "label": {
+     "en": "2,500–4,999 kWh a year",
+     "ar": "٢٬٥٠٠–٤٬٩٩٩ كيلووات سنوياً"
+    },
+    "eff": "2026-S1",
+    "chk": "2026-12-16",
+    "every": 180,
+    "src": [
+     "Eurostat",
+     "https://ec.europa.eu/eurostat/databrowser/view/nrg_pc_204/default/table?lang=en"
+    ]
+   }
+  },
+  "HR": {
+   "power": {
+    "v": 0.1816,
+    "unit": "EUR",
+    "label": {
+     "en": "2,500–4,999 kWh a year",
+     "ar": "٢٬٥٠٠–٤٬٩٩٩ كيلووات سنوياً"
+    },
+    "eff": "2026-S1",
+    "chk": "2026-12-16",
+    "every": 180,
+    "src": [
+     "Eurostat",
+     "https://ec.europa.eu/eurostat/databrowser/view/nrg_pc_204/default/table?lang=en"
+    ]
+   }
+  },
+  "CY": {
+   "power": {
+    "v": 0.2688,
+    "unit": "EUR",
+    "label": {
+     "en": "2,500–4,999 kWh a year",
+     "ar": "٢٬٥٠٠–٤٬٩٩٩ كيلووات سنوياً"
+    },
+    "eff": "2026-S1",
+    "chk": "2026-12-16",
+    "every": 180,
+    "src": [
+     "Eurostat",
+     "https://ec.europa.eu/eurostat/databrowser/view/nrg_pc_204/default/table?lang=en"
+    ]
+   }
+  },
+  "CZ": {
+   "power": {
+    "v": 0.2884,
+    "unit": "EUR",
+    "label": {
+     "en": "2,500–4,999 kWh a year",
+     "ar": "٢٬٥٠٠–٤٬٩٩٩ كيلووات سنوياً"
+    },
+    "eff": "2026-S1",
+    "chk": "2026-12-16",
+    "every": 180,
+    "src": [
+     "Eurostat",
+     "https://ec.europa.eu/eurostat/databrowser/view/nrg_pc_204/default/table?lang=en"
+    ]
+   }
+  },
+  "DK": {
+   "power": {
+    "v": 0.2375,
+    "unit": "EUR",
+    "label": {
+     "en": "2,500–4,999 kWh a year",
+     "ar": "٢٬٥٠٠–٤٬٩٩٩ كيلووات سنوياً"
+    },
+    "eff": "2026-S1",
+    "chk": "2026-12-16",
+    "every": 180,
+    "src": [
+     "Eurostat",
+     "https://ec.europa.eu/eurostat/databrowser/view/nrg_pc_204/default/table?lang=en"
+    ]
+   }
+  },
+  "EE": {
+   "power": {
+    "v": 0.2118,
+    "unit": "EUR",
+    "label": {
+     "en": "2,500–4,999 kWh a year",
+     "ar": "٢٬٥٠٠–٤٬٩٩٩ كيلووات سنوياً"
+    },
+    "eff": "2026-S1",
+    "chk": "2026-12-16",
+    "every": 180,
+    "src": [
+     "Eurostat",
+     "https://ec.europa.eu/eurostat/databrowser/view/nrg_pc_204/default/table?lang=en"
+    ]
+   }
+  },
+  "FI": {
+   "power": {
+    "v": 0.2694,
+    "unit": "EUR",
+    "label": {
+     "en": "2,500–4,999 kWh a year",
+     "ar": "٢٬٥٠٠–٤٬٩٩٩ كيلووات سنوياً"
+    },
+    "eff": "2026-S1",
+    "chk": "2026-12-16",
+    "every": 180,
+    "src": [
+     "Eurostat",
+     "https://ec.europa.eu/eurostat/databrowser/view/nrg_pc_204/default/table?lang=en"
+    ]
+   }
+  },
+  "FR": {
+   "power": {
+    "v": 0.2485,
+    "unit": "EUR",
+    "label": {
+     "en": "2,500–4,999 kWh a year",
+     "ar": "٢٬٥٠٠–٤٬٩٩٩ كيلووات سنوياً"
+    },
+    "eff": "2026-S1",
+    "chk": "2026-12-16",
+    "every": 180,
+    "src": [
+     "Eurostat",
+     "https://ec.europa.eu/eurostat/databrowser/view/nrg_pc_204/default/table?lang=en"
+    ]
+   }
+  },
+  "DE": {
+   "power": {
+    "v": 0.3618,
+    "unit": "EUR",
+    "label": {
+     "en": "2,500–4,999 kWh a year",
+     "ar": "٢٬٥٠٠–٤٬٩٩٩ كيلووات سنوياً"
+    },
+    "eff": "2026-S1",
+    "chk": "2026-12-16",
+    "every": 180,
+    "src": [
+     "Eurostat",
+     "https://ec.europa.eu/eurostat/databrowser/view/nrg_pc_204/default/table?lang=en"
+    ]
+   }
+  },
+  "GR": {
+   "power": {
+    "v": 0.2401,
+    "unit": "EUR",
+    "label": {
+     "en": "2,500–4,999 kWh a year",
+     "ar": "٢٬٥٠٠–٤٬٩٩٩ كيلووات سنوياً"
+    },
+    "eff": "2026-S1",
+    "chk": "2026-12-16",
+    "every": 180,
+    "src": [
+     "Eurostat",
+     "https://ec.europa.eu/eurostat/databrowser/view/nrg_pc_204/default/table?lang=en"
+    ]
+   }
+  },
+  "HU": {
+   "power": {
+    "v": 0.1139,
+    "unit": "EUR",
+    "label": {
+     "en": "2,500–4,999 kWh a year",
+     "ar": "٢٬٥٠٠–٤٬٩٩٩ كيلووات سنوياً"
+    },
+    "eff": "2026-S1",
+    "chk": "2026-12-16",
+    "every": 180,
+    "src": [
+     "Eurostat",
+     "https://ec.europa.eu/eurostat/databrowser/view/nrg_pc_204/default/table?lang=en"
+    ]
+   }
+  },
+  "IE": {
+   "power": {
+    "v": 0.3871,
+    "unit": "EUR",
+    "label": {
+     "en": "2,500–4,999 kWh a year",
+     "ar": "٢٬٥٠٠–٤٬٩٩٩ كيلووات سنوياً"
+    },
+    "eff": "2026-S1",
+    "chk": "2026-12-16",
+    "every": 180,
+    "src": [
+     "Eurostat",
+     "https://ec.europa.eu/eurostat/databrowser/view/nrg_pc_204/default/table?lang=en"
+    ]
+   }
+  },
+  "IT": {
+   "power": {
+    "v": 0.3142,
+    "unit": "EUR",
+    "label": {
+     "en": "2,500–4,999 kWh a year",
+     "ar": "٢٬٥٠٠–٤٬٩٩٩ كيلووات سنوياً"
+    },
+    "eff": "2026-S1",
+    "chk": "2026-12-16",
+    "every": 180,
+    "src": [
+     "Eurostat",
+     "https://ec.europa.eu/eurostat/databrowser/view/nrg_pc_204/default/table?lang=en"
+    ]
+   }
+  },
+  "LV": {
+   "power": {
+    "v": 0.2415,
+    "unit": "EUR",
+    "label": {
+     "en": "2,500–4,999 kWh a year",
+     "ar": "٢٬٥٠٠–٤٬٩٩٩ كيلووات سنوياً"
+    },
+    "eff": "2026-S1",
+    "chk": "2026-12-16",
+    "every": 180,
+    "src": [
+     "Eurostat",
+     "https://ec.europa.eu/eurostat/databrowser/view/nrg_pc_204/default/table?lang=en"
+    ]
+   }
+  },
+  "LT": {
+   "power": {
+    "v": 0.2162,
+    "unit": "EUR",
+    "label": {
+     "en": "2,500–4,999 kWh a year",
+     "ar": "٢٬٥٠٠–٤٬٩٩٩ كيلووات سنوياً"
+    },
+    "eff": "2026-S1",
+    "chk": "2026-12-16",
+    "every": 180,
+    "src": [
+     "Eurostat",
+     "https://ec.europa.eu/eurostat/databrowser/view/nrg_pc_204/default/table?lang=en"
+    ]
+   }
+  },
+  "LU": {
+   "power": {
+    "v": 0.2023,
+    "unit": "EUR",
+    "label": {
+     "en": "2,500–4,999 kWh a year",
+     "ar": "٢٬٥٠٠–٤٬٩٩٩ كيلووات سنوياً"
+    },
+    "eff": "2026-S1",
+    "chk": "2026-12-16",
+    "every": 180,
+    "src": [
+     "Eurostat",
+     "https://ec.europa.eu/eurostat/databrowser/view/nrg_pc_204/default/table?lang=en"
+    ]
+   }
+  },
+  "MT": {
+   "power": {
+    "v": 0.1268,
+    "unit": "EUR",
+    "label": {
+     "en": "2,500–4,999 kWh a year",
+     "ar": "٢٬٥٠٠–٤٬٩٩٩ كيلووات سنوياً"
+    },
+    "eff": "2026-S1",
+    "chk": "2026-12-16",
+    "every": 180,
+    "src": [
+     "Eurostat",
+     "https://ec.europa.eu/eurostat/databrowser/view/nrg_pc_204/default/table?lang=en"
+    ]
+   }
+  },
+  "NL": {
+   "power": {
+    "v": 0.244,
+    "unit": "EUR",
+    "label": {
+     "en": "2,500–4,999 kWh a year",
+     "ar": "٢٬٥٠٠–٤٬٩٩٩ كيلووات سنوياً"
+    },
+    "eff": "2026-S1",
+    "chk": "2026-12-16",
+    "every": 180,
+    "src": [
+     "Eurostat",
+     "https://ec.europa.eu/eurostat/databrowser/view/nrg_pc_204/default/table?lang=en"
+    ]
+   }
+  },
+  "PL": {
+   "power": {
+    "v": 0.2999,
+    "unit": "EUR",
+    "label": {
+     "en": "2,500–4,999 kWh a year",
+     "ar": "٢٬٥٠٠–٤٬٩٩٩ كيلووات سنوياً"
+    },
+    "eff": "2026-S1",
+    "chk": "2026-12-16",
+    "every": 180,
+    "src": [
+     "Eurostat",
+     "https://ec.europa.eu/eurostat/databrowser/view/nrg_pc_204/default/table?lang=en"
+    ]
+   }
+  },
+  "PT": {
+   "power": {
+    "v": 0.2367,
+    "unit": "EUR",
+    "label": {
+     "en": "2,500–4,999 kWh a year",
+     "ar": "٢٬٥٠٠–٤٬٩٩٩ كيلووات سنوياً"
+    },
+    "eff": "2026-S1",
+    "chk": "2026-12-16",
+    "every": 180,
+    "src": [
+     "Eurostat",
+     "https://ec.europa.eu/eurostat/databrowser/view/nrg_pc_204/default/table?lang=en"
+    ]
+   }
+  },
+  "RO": {
+   "power": {
+    "v": 0.2836,
+    "unit": "EUR",
+    "label": {
+     "en": "2,500–4,999 kWh a year",
+     "ar": "٢٬٥٠٠–٤٬٩٩٩ كيلووات سنوياً"
+    },
+    "eff": "2026-S1",
+    "chk": "2026-12-16",
+    "every": 180,
+    "src": [
+     "Eurostat",
+     "https://ec.europa.eu/eurostat/databrowser/view/nrg_pc_204/default/table?lang=en"
+    ]
+   }
+  },
+  "SK": {
+   "power": {
+    "v": 0.1985,
+    "unit": "EUR",
+    "label": {
+     "en": "2,500–4,999 kWh a year",
+     "ar": "٢٬٥٠٠–٤٬٩٩٩ كيلووات سنوياً"
+    },
+    "eff": "2026-S1",
+    "chk": "2026-12-16",
+    "every": 180,
+    "src": [
+     "Eurostat",
+     "https://ec.europa.eu/eurostat/databrowser/view/nrg_pc_204/default/table?lang=en"
+    ]
+   }
+  },
+  "SI": {
+   "power": {
+    "v": 0.2118,
+    "unit": "EUR",
+    "label": {
+     "en": "2,500–4,999 kWh a year",
+     "ar": "٢٬٥٠٠–٤٬٩٩٩ كيلووات سنوياً"
+    },
+    "eff": "2026-S1",
+    "chk": "2026-12-16",
+    "every": 180,
+    "src": [
+     "Eurostat",
+     "https://ec.europa.eu/eurostat/databrowser/view/nrg_pc_204/default/table?lang=en"
+    ]
+   }
+  },
+  "ES": {
+   "power": {
+    "v": 0.2509,
+    "unit": "EUR",
+    "label": {
+     "en": "2,500–4,999 kWh a year",
+     "ar": "٢٬٥٠٠–٤٬٩٩٩ كيلووات سنوياً"
+    },
+    "eff": "2026-S1",
+    "chk": "2026-12-16",
+    "every": 180,
+    "src": [
+     "Eurostat",
+     "https://ec.europa.eu/eurostat/databrowser/view/nrg_pc_204/default/table?lang=en"
+    ]
+   }
+  },
+  "SE": {
+   "power": {
+    "v": 0.3062,
+    "unit": "EUR",
+    "label": {
+     "en": "2,500–4,999 kWh a year",
+     "ar": "٢٬٥٠٠–٤٬٩٩٩ كيلووات سنوياً"
+    },
+    "eff": "2026-S1",
+    "chk": "2026-12-16",
+    "every": 180,
+    "src": [
+     "Eurostat",
+     "https://ec.europa.eu/eurostat/databrowser/view/nrg_pc_204/default/table?lang=en"
+    ]
+   }
+  }
+ }
+}

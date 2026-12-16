@@ -1,0 +1,33 @@
+name: prices
+
+on:
+  schedule:
+    - cron: '17 5 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: prices
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Build fares.json
+        run: node publish.mjs --out fares.json
+
+      - name: Commit if the numbers changed
+        run: |
+          git add fares.json
+          if git diff --cached --quiet; then
+            echo "no change"
+            exit 0
+          fi
+          git -c user.name="worldmap-prices" -c user.email="actions@users.noreply.github.com" \
+            commit -m "prices: $(date -u +%Y-%m-%d)"
+          git push
